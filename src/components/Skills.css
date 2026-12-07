@@ -1,0 +1,113 @@
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.35rem;
+}
+
+.skill-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  opacity: 0.75;
+  background: var(--gradient-primary);
+}
+
+.skill-card--blue::before {
+  background: linear-gradient(90deg, #3b82f6, #22d3ee);
+}
+
+.skill-card--pink::before {
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+}
+
+.skill-card--cyan::before {
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+}
+
+.skill-card__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+}
+
+.skill-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(139, 92, 246, 0.14);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  color: #c4b5fd;
+  transition: transform var(--transition-fast);
+}
+
+.skill-card:hover .skill-card__icon {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.skill-card__title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.skill-card__desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.skill-card__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.85rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.skill-pill svg {
+  color: #60a5fa;
+}
+
+.skill-pill:hover {
+  transform: translateY(-2px);
+  background: rgba(139, 92, 246, 0.18);
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #ffffff;
+}

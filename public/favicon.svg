@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lr-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090b18" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#lr-grad)" stroke-width="3" />
+  <text
+    x="50%"
+    y="54%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="Space Grotesk, Inter, sans-serif"
+    font-weight="700"
+    font-size="25"
+    fill="url(#lr-grad)"
+  >
+    LR
+  </text>
+</svg>

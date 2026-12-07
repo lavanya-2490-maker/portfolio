@@ -1,0 +1,81 @@
+.bg-effects {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 35%, transparent 100%);
+  opacity: 0.45;
+}
+
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  opacity: 0.32;
+  animation: orb-drift 18s ease-in-out infinite alternate;
+}
+
+.bg-orb--purple {
+  width: 440px;
+  height: 440px;
+  top: -120px;
+  left: -100px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.72), transparent 70%);
+}
+
+.bg-orb--blue {
+  width: 480px;
+  height: 480px;
+  top: 22%;
+  right: -140px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.65), transparent 70%);
+  animation-delay: -5s;
+}
+
+.bg-orb--pink {
+  width: 380px;
+  height: 380px;
+  bottom: -110px;
+  left: 32%;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.45), transparent 70%);
+  animation-delay: -9s;
+}
+
+.bg-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(196, 181, 253, 0.65);
+  box-shadow: 0 0 12px rgba(96, 165, 250, 0.65);
+  animation: particle-float ease-in-out infinite;
+}
+
+@keyframes orb-drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(38px, 28px, 0) scale(1.08);
+  }
+}
+
+@keyframes particle-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(12px, -22px, 0);
+    opacity: 0.85;
+  }
+}
